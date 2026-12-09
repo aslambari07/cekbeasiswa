@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /pelajar/
+Disallow: /mitra/
+Disallow: /admin/
+Disallow: /dashboard
+
+Sitemap: /sitemap.xml
